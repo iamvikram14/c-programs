@@ -1,0 +1,6 @@
+.DS_Store
+._*
+temp_exec
+*.out
+*.o
+*.dSYM/
